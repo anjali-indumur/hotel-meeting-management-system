@@ -82,5 +82,4 @@ The public URL is temporary and works only while the app and tunnel are running.
 
 ![Booking screen](booking.png)
 
-## Notes
-This is a sample project implementation based on the supplied project description, not verified original internship source code. Review and understand the code before representing it as your own work.
+
